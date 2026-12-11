@@ -1,0 +1,177 @@
+/* Global Reset & Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(37, 37, 37);
+  background-color: #fafafa;
+}
+
+/* Navigation Bar CSS */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+  background-color: #ffffffe5;
+}
+
+nav ul {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  color: #26e29a;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Banner Image CSS */
+.homeBanner img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 4%;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+/* About Us Section */
+.about_section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto 5%;
+  border-radius: 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(128, 127, 127, 0.25);
+  overflow: hidden; /* Keeps image corners rounded automatically */
+}
+
+#sectionBanner {
+  flex: 1;
+  height: 450px;
+}
+
+#sectionBanner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+#aboutUs {
+  flex: 1;
+  padding: 30px 40px 30px 0;
+}
+
+#aboutUs h2 {
+  margin-bottom: 16px;
+  font-size: 28px;
+}
+
+#aboutUs p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+#aboutUs button {
+  background-color: #ccccff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 15px;
+  border-radius: 6px;
+  box-shadow: 2px 2px 5px rgba(128, 127, 127, 0.4);
+  font-weight: bold;
+  color: rgb(37, 37, 37);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+}
+
+#aboutUs button:hover {
+  background-color: #b8b8ff;
+  transform: translateY(-2px);
+}
+
+
+/* Footer Section CSS */
+.footer_section {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  background-color: #efffef;
+  padding: 40px 30px;
+}
+
+#footer_logo,
+#quick_links,
+#contact_info {
+  max-width: 300px;
+  padding: 10px;
+}
+
+#footer_logo p {
+  margin-top: 12px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+#quick_links h3,
+#contact_info h3 {
+  margin-bottom: 12px;
+}
+
+#quick_links p,
+#contact_info p {
+  margin-bottom: 8px;
+}
+
+#quick_links p a,
+#contact_info p a {
+  text-decoration: none;
+  color: rgb(37, 37, 37);
+  transition: color 0.3s ease;
+}
+
+#quick_links p a:hover,
+#contact_info p a:hover {
+  color: #26e29a;
+  text-decoration: underline dotted;
+}
+
+.copyright {
+  text-align: center;
+  background-color: #efffef;
+  padding: 15px;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  font-size: 14px;
+}
